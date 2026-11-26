@@ -1,6 +1,6 @@
-# Card Insert Studio v0.4.1
-Static browser application. Deploy to Vercel (Framework Other, no build command, output directory `.`), or serve locally using `python3 -m http.server 8000`.
+# Card Insert Studio v0.4.2
+Static browser app. Deploy to Vercel (Framework Other, no build command, output directory `.`), or serve locally with `python3 -m http.server 8000`.
 
-All layers use alternating 45°/135° diagonal solid infill. Concentric infill and the transition control are removed; older JSON transition settings are ignored. Nominal geometry, perimeter offsets, infill inset, extrusion and speeds are unchanged from v0.4. Ironing remains optional and off by default. Fixed an undefined layer reference in the design statistics display.
+Opening compensation is a total dimensional adjustment in mm, split equally across opposite edges. It affects preview, STL and G-code. Existing JSON without compensation fields defaults to zero. Helmar and 1963 Topps Bazooka All-Time Greats presets use +0.25 mm horizontal and +0.50 mm vertical; other presets use zero. Bazooka card is 1.625 × 2.5 in, portrait, standard One-Touch, 1.4 mm thickness. Do not add compensation twice.
 
-Select a preset, click Slice & Preview, inspect layers, then export G-code. Experimental Ender-3 Pro PLA slicer, 0.4 mm nozzle. Estimates are approximate. Physical fit and gap-free coverage require a new print. Supervise printing. Run `npm test` for automated smoke tests.
+Alternating diagonal slicing, speeds and overlap are unchanged from v0.4.1; ironing remains optional and off by default. Slice & Preview before exporting. Experimental Ender-3 Pro PLA G-code: inspect and supervise printing. Run `npm test` for geometry and slicing tests. Compensation is provisional pending physical testing.

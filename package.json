@@ -1,1 +1,1 @@
-{"name":"card-insert-studio","version":"0.4.0","type":"module","scripts":{"test":"node test.js"}}
+{"name":"card-insert-studio","version":"0.4.2","type":"module","scripts":{"test":"node test.js"}}
